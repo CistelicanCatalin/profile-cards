@@ -1,0 +1,33 @@
+name: Profile Cards
+description: Animated, self-hosted SVG cards for your GitHub profile README. Counts private contributions, no external service.
+author: CistelicanCatalin
+branding:
+  icon: activity
+  color: green
+inputs:
+  token:
+    description: Token used to read your contribution calendar. The default GITHUB_TOKEN of the workflow is enough.
+    required: false
+    default: ${{ github.token }}
+  username:
+    description: Whose profile to draw. Defaults to the owner of the repository running the workflow.
+    required: false
+    default: ${{ github.repository_owner }}
+  config:
+    description: Path to the JSON config with your header, stack, services and contact card.
+    required: false
+    default: .github/profile-cards.json
+  output_dir:
+    description: Folder the SVG files are written to.
+    required: false
+    default: dist
+  cards:
+    description: "Comma-separated list of cards to write. Default: every card your config allows (header, stack, stats, rings, calendar, activity, build, contact, divider)."
+    required: false
+    default: ""
+outputs:
+  cards:
+    description: Comma-separated list of the SVG files that were written.
+runs:
+  using: node24
+  main: src/index.mjs

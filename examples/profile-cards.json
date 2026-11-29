@@ -1,0 +1,36 @@
+{
+  "header": {
+    "name": "Cătălin-Cristian Cistelican",
+    "subtitle": "Full-stack web developer · PHP · JavaScript / TypeScript · MySQL",
+    "highlight": "horizen.ro",
+    "status": "Available for projects",
+    "lines": [
+      "Multi-tenant SaaS platforms",
+      "Marketplaces and e-commerce",
+      "Internal tools people actually use",
+      "Integrations that survive failures",
+      "Open to freelance and contract work"
+    ]
+  },
+  "stack": [
+    [["PHP 8", "#777BB4"], ["JavaScript", "#F7DF1E"], ["TypeScript", "#3178C6"], ["Node.js", "#5FA04E"], ["React", "#61DAFB"],
+     ["Next.js", "var(--text)"], ["Astro", "#BC52EE"], ["Vite", "#646CFF"], ["Python", "#3776AB"], ["HTML / CSS", "#E34F26"]],
+    [["MySQL", "#4479A1"], ["MongoDB", "#47A248"], ["SQLite", "#0F80CC"], ["WordPress", "#21759B"], ["WooCommerce", "#96588A"],
+     ["Docker", "#2496ED"], ["Nginx", "#009639"], ["Caddy", "#1F88C0"], ["GitHub Actions", "#2088FF"], ["Vercel", "var(--text)"],
+     ["Netlify", "#00C7B7"], ["REST APIs", "var(--accent)"], ["Webhooks", "var(--accent)"]]
+  ],
+  "build": [
+    { "icon": "layers", "title": "Multi-tenant SaaS", "lines": ["One codebase, many organisations,", "strict tenant isolation"] },
+    { "icon": "bag", "title": "Marketplaces & shops", "lines": ["Vendors, split orders, payouts,", "stock reservation"] },
+    { "icon": "gear", "title": "Internal business tools", "lines": ["Stock, approvals, barcode", "scanning, audit trails"] },
+    { "icon": "play", "title": "Learning platforms", "lines": ["Courses, quizzes, progress", "tracking, certificates"] },
+    { "icon": "link", "title": "Integrations", "lines": ["Payments, accounting, CRM,", "webhooks that retry"] },
+    { "icon": "shield", "title": "Audits & maintenance", "lines": ["Performance, security,", "deploys and backups"] }
+  ],
+  "contact": {
+    "title": "Have a project in mind?",
+    "subtitle": "You work directly with the person who writes the code.",
+    "line": "hello@horizen.ro  ·  horizen.ro  ·  LinkedIn",
+    "button": "Start a project"
+  }
+}
