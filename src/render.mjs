@@ -14,6 +14,7 @@ const range = (a, b) =>
   a === b ? fmt(a, true) : `${fmt(a, a.slice(0, 4) !== b.slice(0, 4))} – ${fmt(b, true)}`;
 const monthName = (key, long = false) =>
   new Date(key + '-01T00:00:00Z').toLocaleDateString('en-US', { month: long ? 'long' : 'short', year: long ? 'numeric' : undefined, timeZone: 'UTC' });
+const slugId = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'project';
 const monthOnly = (key) => new Date(key + '-01T00:00:00Z').toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' });
 
 const FONT = `-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`;
@@ -99,8 +100,10 @@ export function renderAll({ cal, config = {} }) {
   // ---------- header ----------
   const h = config.header;
   if (h?.name) {
-    const lines = h.lines?.length ? h.lines : [''];
-    const HW = 800, HH = 190, fs = 18, charW = fs * 0.56, tx = 74, ty = 150;
+    // Without typed lines the card is shorter and shows just the title, subtitle and status.
+    const typing = (h.lines?.length ?? 0) > 0;
+    const lines = typing ? h.lines : ['-'];
+    const HW = 800, HH = typing ? 190 : 128, fs = 18, charW = fs * 0.56, tx = 74, ty = 150;
     // One shared timeline: a clip rectangle types each line in, holds it, then erases it.
     const TYPE = 0.06, ERASE = 0.025, HOLD = 1.8, GAP = 0.35;
     const slots = [];
@@ -142,7 +145,7 @@ export function renderAll({ cal, config = {} }) {
     <circle cx="${HW - 186}" cy="40" r="5" fill="var(--accent)"/>
     <text x="${HW - 172}" y="45" font-size="14" class="muted">${esc(h.status)}</text>
   </g>` : '';
-    out.header = svg(HW, HH, [h.name, h.subtitle, ...lines].filter(Boolean).join('. '), `
+    out.header = svg(HW, HH, [h.name, h.subtitle, ...(typing ? lines : [])].filter(Boolean).join('. '), `
   ${frame(HW, HH)}${sheen(HW)}
   <g style="font-family:${MONO}" class="muted" font-size="13">
     ${floaters}
@@ -151,7 +154,7 @@ export function renderAll({ cal, config = {} }) {
   <g class="rise" style="animation-delay:.15s">
     <text x="40" y="98" font-size="16" class="muted">${esc(h.subtitle ?? '')}${h.highlight ? `${h.subtitle ? ' · ' : ''}<tspan class="accent" font-weight="600">${esc(h.highlight)}</tspan>` : ''}</text>
   </g>
-  <g class="rise" style="animation-delay:.3s">
+  ${typing ? `<g class="rise" style="animation-delay:.3s">
     <text x="40" y="${ty}" font-size="${fs}" class="muted" style="font-family:${MONO}">&gt;_</text>
     <defs><clipPath id="type"><rect x="${tx}" y="${ty - fs}" width="0" height="${fs + 8}">
       <animate attributeName="width" values="${widths.join(';')}" keyTimes="${keyTimes.join(';')}" calcMode="discrete" dur="${dur}" repeatCount="indefinite"/>
@@ -162,7 +165,7 @@ export function renderAll({ cal, config = {} }) {
     <rect y="${ty - fs + 3}" width="${r2(charW * 0.9)}" height="${fs + 2}" fill="var(--accent)" class="blink" x="${tx + 2}">
       <animate attributeName="x" values="${xs.join(';')}" keyTimes="${keyTimes.join(';')}" calcMode="discrete" dur="${dur}" repeatCount="indefinite"/>
     </rect>
-  </g>
+  </g>` : ''}
   ${status}`, `
     .dot { transform-origin: center; transform-box: fill-box; animation: pulse 2s ease-out infinite; }
     @keyframes pulse { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
@@ -404,7 +407,53 @@ export function renderAll({ cal, config = {} }) {
     code: `<g><path d="M10 7 L2 15 L10 23 M20 7 L28 15 L20 23" fill="none" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
       <rect x="13.5" y="8" width="3" height="14" rx="1.5" fill="var(--accent)"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></rect></g>`,
     chart: `<g>${[0, 1, 2, 3].map((k) => `<rect x="${k * 8}" y="30" width="6" height="0" rx="1.5" fill="var(--accent)"><animate attributeName="height" values="0;${8 + k * 6};${8 + k * 6};0" keyTimes="0;.3;.85;1" dur="3s" begin="${k * 0.15}s" repeatCount="indefinite"/><animate attributeName="y" values="30;${22 - k * 6};${22 - k * 6};30" keyTimes="0;.3;.85;1" dur="3s" begin="${k * 0.15}s" repeatCount="indefinite"/></rect>`).join('')}</g>`,
+    // A heartbeat line that keeps redrawing itself.
+    pulse: `<g><path d="M1 16 H8 L11 8 L16 25 L20 11 L23 16 H29" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="60">
+      <animate attributeName="stroke-dashoffset" values="60;0;0;-60" keyTimes="0;.45;.7;1" dur="2.4s" repeatCount="indefinite"/></path></g>`,
+    // Three stacked cards fanning out and back.
+    cards: `<g>${[2, 1, 0].map((k) => `<rect x="5" y="7" width="20" height="16" rx="3" fill="var(--bg)" stroke="var(--accent)" stroke-width="2" opacity="${1 - k * 0.3}" transform="rotate(0 15 30)"><animateTransform attributeName="transform" type="rotate" values="0 15 30;${(k - 1) * 12} 15 30;${(k - 1) * 12} 15 30;0 15 30" keyTimes="0;.3;.7;1" dur="3.2s" repeatCount="indefinite"/></rect>`).join('')}</g>`,
   };
+
+  // ---------- projects: one linkable card per project ----------
+  // Rendered as separate files (project-<id>.svg) so each can be wrapped in its own link.
+  const wrap = (text, maxChars) => {
+    const lines = [''];
+    for (const word of String(text).split(/\s+/)) {
+      const cur = lines[lines.length - 1];
+      if ((cur + ' ' + word).trim().length > maxChars && cur) lines.push(word);
+      else lines[lines.length - 1] = (cur + ' ' + word).trim();
+    }
+    return lines;
+  };
+  (config.projects ?? []).forEach((pr, idx) => {
+    if (!pr?.name) return;
+    const id = slugId(pr.id ?? pr.name);
+    const PW = 420, PH = 200;
+    const lines = wrap(pr.description ?? '', 56).slice(0, 3);
+    const tags = (pr.tags ?? []).slice(0, 4);
+    let tx = 24;
+    const pills = tags.map((t) => {
+      const w = r2(String(t).length * 6.2 + 22);
+      const el = `<g transform="translate(${r2(tx)} ${PH - 42})"><rect width="${w}" height="22" rx="11" fill="var(--soft)"/><text x="${r2(w / 2)}" y="15" font-size="11.5" font-weight="600" text-anchor="middle" class="accent">${esc(t)}</text></g>`;
+      tx += w + 6;
+      return el;
+    }).join('');
+    out[`project-${id}`] = svg(PW, PH, `${pr.name}: ${pr.description ?? ''}`, `
+  ${frame(PW, PH)}${sheen(PW)}
+  <g class="rise" style="animation-delay:${r2(idx * 0.15)}s">
+    <rect x="24" y="24" width="46" height="46" rx="12" fill="var(--soft)"/>
+    <g transform="translate(32 31)">${icons[pr.icon] ?? icons.code}</g>
+    <text x="84" y="44" font-size="19" font-weight="700">${esc(pr.name)}</text>
+    <text x="84" y="64" font-size="12.5" class="muted">${esc(pr.subtitle ?? 'Open source')}</text>
+  </g>
+  <g class="rise" style="animation-delay:${r2(idx * 0.15 + 0.15)}s">
+    ${lines.map((l, k) => `<text x="24" y="${100 + k * 19}" font-size="13.5" class="muted">${esc(l)}</text>`).join('')}
+  </g>
+  <g class="rise" style="animation-delay:${r2(idx * 0.15 + 0.3)}s">${pills}</g>
+  <g class="nudge"><text x="${PW - 24}" y="44" font-size="13" font-weight="600" text-anchor="end" class="accent">${esc(pr.cta ?? 'View on GitHub')} →</text></g>`, `
+    .nudge { animation: nudge 1.8s ease-in-out infinite; }
+    @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }`);
+  });
   const cards = (config.build ?? []).slice(0, 9);
   if (cards.length) {
     const BW = 800, pad = 16, gap = 12, cols = 3, cw = (BW - 2 * pad - (cols - 1) * gap) / cols, ch = 104;

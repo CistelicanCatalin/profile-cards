@@ -89,6 +89,9 @@ jobs:
     { "icon": "gear", "title": "Tooling", "lines": ["CLIs and automation", "for developer teams"] },
     { "icon": "shield", "title": "Reliability", "lines": ["Monitoring, alerts,", "post-mortems"] }
   ],
+  "projects": [
+    { "id": "queuectl", "name": "queuectl", "icon": "code", "subtitle": "Open source · Go", "description": "A small CLI to inspect and replay messages in a Redis-backed job queue.", "tags": ["CLI", "Redis"] }
+  ],
   "contact": {
     "title": "Let's work together",
     "subtitle": "I reply within a day.",
@@ -118,19 +121,29 @@ Wrap a card in a link to make it clickable, for example the contact card:
 
 | File | What it shows | Needs config |
 |---|---|---|
-| `header.svg` | Name, subtitle, a typed line cycling through your `lines`, status dot, drifting code symbols | `header` |
+| `header.svg` | Title, subtitle, status dot. Optional: a typed line cycling through `lines` and drifting code symbols (`floaters`, set to `[]` to hide) | `header` |
 | `stack.svg` | Rows of technology pills scrolling in alternating directions | `stack` |
 | `stats.svg` | Contributions in the last year and this month, current and longest streak, with rolling numbers | no |
 | `rings.svg` | Active days, weeks and months as animated rings | no |
 | `calendar.svg` | Your contribution calendar, lighting up in a wave with a sweeping highlight | no |
 | `activity.svg` | Contributions per month for the last 12 months, with the change against last month | no |
 | `build.svg` | Up to nine service cards with looping icons | `build` |
+| `project-<id>.svg` | One card per project: icon, name, description, tags. Wrap each in a link to the repo | `projects` |
 | `contact.svg` | Call to action with a pulsing button | `contact` |
 | `divider.svg` | Animated section divider | no |
 
-### Icons for `build`
+### Icons for `build` and `projects`
 
-`layers` · `bag` · `gear` · `play` · `link` · `shield` · `code` · `chart`
+`layers` · `bag` · `gear` · `play` · `link` · `shield` · `code` · `chart` · `pulse` · `cards`
+
+### Project cards side by side
+
+```html
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME/queuectl"><img alt="queuectl" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/project-queuectl.svg" width="49%"></a>
+  <a href="https://github.com/YOUR_USERNAME/other"><img alt="other" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/project-other.svg" width="49%"></a>
+</p>
+```
 
 ### Stack colours
 
