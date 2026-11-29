@@ -23,6 +23,13 @@ const DEFAULT_THEME = {
   accent: { light: '#1a7f37', dark: '#3fb950' },
   accent2: { light: '#2da44e', dark: '#2ea043' },
   soft: { light: '#dafbe1', dark: '#0f2e1a' },
+  // Calendar cells from "no contributions" to "most contributions".
+  levels: {
+    light: ['#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39'],
+    dark: ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353'],
+  },
+  // Highlight that sweeps across the calendar.
+  sweep: '#56d364',
 };
 
 export function renderAll({ cal, config = {} }) {
@@ -313,7 +320,7 @@ export function renderAll({ cal, config = {} }) {
     out.calendar = svg(CW, CH, `Contribution calendar: ${cal.totalContributions} contributions in the last year`, `
   <defs>
     <linearGradient id="sweep" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#56d364" stop-opacity="0"/><stop offset=".5" stop-color="#56d364" stop-opacity=".6"/><stop offset="1" stop-color="#56d364" stop-opacity="0"/>
+      <stop offset="0" stop-color="${esc(theme.sweep)}" stop-opacity="0"/><stop offset=".5" stop-color="${esc(theme.sweep)}" stop-opacity=".6"/><stop offset="1" stop-color="${esc(theme.sweep)}" stop-opacity="0"/>
     </linearGradient>
     <mask id="filled">${cells.filter((c) => c.d.contributionCount > 0).map((c) => `<rect x="${c.x}" y="${c.y}" width="${cell}" height="${cell}" rx="2" fill="#fff"/>`).join('')}</mask>
   </defs>
@@ -332,8 +339,8 @@ export function renderAll({ cal, config = {} }) {
     ${[0, 1, 2, 3, 4].map((l) => `<rect x="${CW - 150 + l * 15}" y="${CH - 28}" width="${cell}" height="${cell}" rx="2" class="l${l}"/>`).join('')}
     <text x="${CW - 70}" y="${CH - 18}" class="muted">More</text>
   </g>`, `
-    .l0 { fill: #ebedf0; } .l1 { fill: #9be9a8; } .l2 { fill: #40c463; } .l3 { fill: #30a14e; } .l4 { fill: #216e39; }
-    @media (prefers-color-scheme: dark) { .l0 { fill: #161b22; } .l1 { fill: #0e4429; } .l2 { fill: #006d32; } .l3 { fill: #26a641; } .l4 { fill: #39d353; } }
+    ${theme.levels.light.map((c, k) => `.l${k} { fill: ${c}; }`).join(' ')}
+    @media (prefers-color-scheme: dark) { ${theme.levels.dark.map((c, k) => `.l${k} { fill: ${c}; }`).join(' ')} }
     .c { opacity: 0; animation: pop .45s ease-out forwards; }
     @keyframes pop { from { opacity: 0; } to { opacity: 1; } }`);
   }

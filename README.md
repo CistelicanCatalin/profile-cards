@@ -138,15 +138,22 @@ Each pill is `["Name", "colour"]`. The colour can be any CSS colour, or `var(--t
 
 ### Theme
 
-Change the accent colours (light and dark) with an optional `theme` section:
+Change the colours (light and dark) with an optional `theme` section. Every key is optional; anything you leave out stays GitHub green.
 
 ```json
 "theme": {
   "accent": { "light": "#0969da", "dark": "#58a6ff" },
   "accent2": { "light": "#218bff", "dark": "#388bfd" },
-  "soft": { "light": "#ddf4ff", "dark": "#0c2d6b" }
+  "soft": { "light": "#ddf4ff", "dark": "#0c2d6b" },
+  "levels": {
+    "light": ["#ebedf0", "#b6e3ff", "#54aeff", "#0969da", "#0a3069"],
+    "dark": ["#161b22", "#0c2d6b", "#1f6feb", "#58a6ff", "#a5d6ff"]
+  },
+  "sweep": "#79c0ff"
 }
 ```
+
+`accent` colours buttons, numbers and lines, `accent2` the gradients, `soft` the badge background, `levels` the five calendar shades from empty to busiest, and `sweep` the highlight moving across the calendar.
 
 ## Inputs
 
