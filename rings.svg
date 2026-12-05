@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="79 of 371 active days, 24 of 53 active weeks, 8 of 12 active months">
+  <style>
+    :root { --bg:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#59636e; --accent:#1a7f37; --accent2:#2da44e; --soft:#dafbe1; --grid:#eaeef2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0d1117; --border:#30363d; --text:#e6edf3; --muted:#9198a1; --accent:#3fb950; --accent2:#2ea043; --soft:#0f2e1a; --grid:#21262d; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: var(--text); }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--accent); }
+    .rise { opacity: 0; transform: translateY(8px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise, .c { opacity: 1 !important; transform: none !important; } }
+    
+  </style>
+
+  <defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="var(--accent)"/><stop offset="1" stop-color="var(--accent2)"/>
+  </linearGradient></defs>
+  <rect x="0.5" y="0.5" width="799" height="149" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+  <defs><linearGradient id="sheen" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <stop offset=".5" stop-color="var(--accent)" stop-opacity="1"/>
+    <stop offset="1" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+  </linearGradient></defs>
+  <rect x="10" y="0.5" width="780" height="3" rx="1.5" fill="url(#sheen)"/>
+  <g class="rise" style="animation-delay:0s">
+    <circle cx="70" cy="77" r="36" fill="none" stroke="var(--grid)" stroke-width="9"/>
+    <circle cx="70" cy="77" r="36" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round"
+      stroke-dasharray="226.19" stroke-dashoffset="226.19" transform="rotate(-90 70 77)">
+      <animate attributeName="stroke-dashoffset" from="226.19" to="178.03" begin="0.3s" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/>
+    </circle>
+    <text x="70" y="82" font-size="14" font-weight="700" text-anchor="middle" class="accent">21%</text>
+    <text x="130" y="71" font-size="26" font-weight="700">79<tspan font-size="14" font-weight="400" class="muted"> / 371</tspan></text>
+    <text x="130" y="93" font-size="13" font-weight="600">active days</text>
+    <text x="130" y="110" font-size="12" class="muted">in the last year</text>
+  </g>
+  <g class="rise" style="animation-delay:0.12s">
+    <circle cx="336.6666666666667" cy="77" r="36" fill="none" stroke="var(--grid)" stroke-width="9"/>
+    <circle cx="336.6666666666667" cy="77" r="36" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round"
+      stroke-dasharray="226.19" stroke-dashoffset="226.19" transform="rotate(-90 336.6666666666667 77)">
+      <animate attributeName="stroke-dashoffset" from="226.19" to="123.77" begin="0.5s" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/>
+    </circle>
+    <text x="336.6666666666667" y="82" font-size="14" font-weight="700" text-anchor="middle" class="accent">45%</text>
+    <text x="396.6666666666667" y="71" font-size="26" font-weight="700">24<tspan font-size="14" font-weight="400" class="muted"> / 53</tspan></text>
+    <text x="396.6666666666667" y="93" font-size="13" font-weight="600">active weeks</text>
+    <text x="396.6666666666667" y="110" font-size="12" class="muted">in the last year</text>
+  </g>
+  <g class="rise" style="animation-delay:0.24s">
+    <circle cx="603.3333333333334" cy="77" r="36" fill="none" stroke="var(--grid)" stroke-width="9"/>
+    <circle cx="603.3333333333334" cy="77" r="36" fill="none" stroke="url(#ring)" stroke-width="9" stroke-linecap="round"
+      stroke-dasharray="226.19" stroke-dashoffset="226.19" transform="rotate(-90 603.3333333333334 77)">
+      <animate attributeName="stroke-dashoffset" from="226.19" to="75.4" begin="0.7s" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/>
+    </circle>
+    <text x="603.3333333333334" y="82" font-size="14" font-weight="700" text-anchor="middle" class="accent">67%</text>
+    <text x="663.3333333333334" y="71" font-size="26" font-weight="700">8<tspan font-size="14" font-weight="400" class="muted"> / 12</tspan></text>
+    <text x="663.3333333333334" y="93" font-size="13" font-weight="600">active months</text>
+    <text x="663.3333333333334" y="110" font-size="12" class="muted">in the last 12</text>
+  </g>
+</svg>
