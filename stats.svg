@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="1166 contributions in the last year, 34 this month, current streak 0 days, longest streak 7 days">
+  <style>
+    :root { --bg:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#59636e; --accent:#1a7f37; --accent2:#2da44e; --soft:#dafbe1; --grid:#eaeef2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0d1117; --border:#30363d; --text:#e6edf3; --muted:#9198a1; --accent:#3fb950; --accent2:#2ea043; --soft:#0f2e1a; --grid:#21262d; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: var(--text); }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--accent); }
+    .rise { opacity: 0; transform: translateY(8px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise, .c { opacity: 1 !important; transform: none !important; } }
+    
+  </style>
+
+  <rect x="0.5" y="0.5" width="799" height="149" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+  <defs><linearGradient id="sheen" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <stop offset=".5" stop-color="var(--accent)" stop-opacity="1"/>
+    <stop offset="1" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+  </linearGradient></defs>
+  <rect x="10" y="0.5" width="780" height="3" rx="1.5" fill="url(#sheen)"/>
+  <line x1="200" y1="34" x2="200" y2="120" stroke="var(--border)"/><line x1="400" y1="34" x2="400" y2="120" stroke="var(--border)"/><line x1="600" y1="34" x2="600" y2="120" stroke="var(--border)"/>
+  <g class="rise" style="animation-delay:0s" text-anchor="middle">
+    <defs><clipPath id="n0c0"><rect x="58.3" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n0c0)"><g>
+      <text x="67.6" y="68" font-size="30" font-weight="700">0</text><text x="67.6" y="104" font-size="30" font-weight="700">1</text><text x="67.6" y="140" font-size="30" font-weight="700">2</text><text x="67.6" y="176" font-size="30" font-weight="700">3</text><text x="67.6" y="212" font-size="30" font-weight="700">4</text><text x="67.6" y="248" font-size="30" font-weight="700">5</text><text x="67.6" y="284" font-size="30" font-weight="700">6</text><text x="67.6" y="320" font-size="30" font-weight="700">7</text><text x="67.6" y="356" font-size="30" font-weight="700">8</text><text x="67.6" y="392" font-size="30" font-weight="700">9</text><text x="67.6" y="428" font-size="30" font-weight="700">0</text><text x="67.6" y="464" font-size="30" font-weight="700">1</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -396" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.3s" dur="1.1s" fill="freeze"/>
+    </g></g>
+    <text x="81.4" y="68" font-size="30" font-weight="700">,</text>
+    <defs><clipPath id="n0c2"><rect x="85.9" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n0c2)"><g>
+      <text x="95.2" y="68" font-size="30" font-weight="700">0</text><text x="95.2" y="104" font-size="30" font-weight="700">1</text><text x="95.2" y="140" font-size="30" font-weight="700">2</text><text x="95.2" y="176" font-size="30" font-weight="700">3</text><text x="95.2" y="212" font-size="30" font-weight="700">4</text><text x="95.2" y="248" font-size="30" font-weight="700">5</text><text x="95.2" y="284" font-size="30" font-weight="700">6</text><text x="95.2" y="320" font-size="30" font-weight="700">7</text><text x="95.2" y="356" font-size="30" font-weight="700">8</text><text x="95.2" y="392" font-size="30" font-weight="700">9</text><text x="95.2" y="428" font-size="30" font-weight="700">0</text><text x="95.2" y="464" font-size="30" font-weight="700">1</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -396" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.3s" dur="1.34s" fill="freeze"/>
+    </g></g>
+    <defs><clipPath id="n0c3"><rect x="104.5" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n0c3)"><g>
+      <text x="113.8" y="68" font-size="30" font-weight="700">0</text><text x="113.8" y="104" font-size="30" font-weight="700">1</text><text x="113.8" y="140" font-size="30" font-weight="700">2</text><text x="113.8" y="176" font-size="30" font-weight="700">3</text><text x="113.8" y="212" font-size="30" font-weight="700">4</text><text x="113.8" y="248" font-size="30" font-weight="700">5</text><text x="113.8" y="284" font-size="30" font-weight="700">6</text><text x="113.8" y="320" font-size="30" font-weight="700">7</text><text x="113.8" y="356" font-size="30" font-weight="700">8</text><text x="113.8" y="392" font-size="30" font-weight="700">9</text><text x="113.8" y="428" font-size="30" font-weight="700">0</text><text x="113.8" y="464" font-size="30" font-weight="700">1</text><text x="113.8" y="500" font-size="30" font-weight="700">2</text><text x="113.8" y="536" font-size="30" font-weight="700">3</text><text x="113.8" y="572" font-size="30" font-weight="700">4</text><text x="113.8" y="608" font-size="30" font-weight="700">5</text><text x="113.8" y="644" font-size="30" font-weight="700">6</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -576" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.3s" dur="1.46s" fill="freeze"/>
+    </g></g>
+    <defs><clipPath id="n0c4"><rect x="123.1" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n0c4)"><g>
+      <text x="132.4" y="68" font-size="30" font-weight="700">0</text><text x="132.4" y="104" font-size="30" font-weight="700">1</text><text x="132.4" y="140" font-size="30" font-weight="700">2</text><text x="132.4" y="176" font-size="30" font-weight="700">3</text><text x="132.4" y="212" font-size="30" font-weight="700">4</text><text x="132.4" y="248" font-size="30" font-weight="700">5</text><text x="132.4" y="284" font-size="30" font-weight="700">6</text><text x="132.4" y="320" font-size="30" font-weight="700">7</text><text x="132.4" y="356" font-size="30" font-weight="700">8</text><text x="132.4" y="392" font-size="30" font-weight="700">9</text><text x="132.4" y="428" font-size="30" font-weight="700">0</text><text x="132.4" y="464" font-size="30" font-weight="700">1</text><text x="132.4" y="500" font-size="30" font-weight="700">2</text><text x="132.4" y="536" font-size="30" font-weight="700">3</text><text x="132.4" y="572" font-size="30" font-weight="700">4</text><text x="132.4" y="608" font-size="30" font-weight="700">5</text><text x="132.4" y="644" font-size="30" font-weight="700">6</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -576" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.3s" dur="1.58s" fill="freeze"/>
+    </g></g>
+    <text x="100" y="96" font-size="14" font-weight="600">Contributions</text>
+    <text x="100" y="118" font-size="12" class="muted">last 12 months</text>
+  </g>
+  <g class="rise" style="animation-delay:0.12s" text-anchor="middle">
+    <defs><clipPath id="n1c0"><rect x="281.4" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n1c0)"><g>
+      <text x="290.7" y="68" font-size="30" font-weight="700">0</text><text x="290.7" y="104" font-size="30" font-weight="700">1</text><text x="290.7" y="140" font-size="30" font-weight="700">2</text><text x="290.7" y="176" font-size="30" font-weight="700">3</text><text x="290.7" y="212" font-size="30" font-weight="700">4</text><text x="290.7" y="248" font-size="30" font-weight="700">5</text><text x="290.7" y="284" font-size="30" font-weight="700">6</text><text x="290.7" y="320" font-size="30" font-weight="700">7</text><text x="290.7" y="356" font-size="30" font-weight="700">8</text><text x="290.7" y="392" font-size="30" font-weight="700">9</text><text x="290.7" y="428" font-size="30" font-weight="700">0</text><text x="290.7" y="464" font-size="30" font-weight="700">1</text><text x="290.7" y="500" font-size="30" font-weight="700">2</text><text x="290.7" y="536" font-size="30" font-weight="700">3</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -468" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.44999999999999996s" dur="1.1s" fill="freeze"/>
+    </g></g>
+    <defs><clipPath id="n1c1"><rect x="300" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n1c1)"><g>
+      <text x="309.3" y="68" font-size="30" font-weight="700">0</text><text x="309.3" y="104" font-size="30" font-weight="700">1</text><text x="309.3" y="140" font-size="30" font-weight="700">2</text><text x="309.3" y="176" font-size="30" font-weight="700">3</text><text x="309.3" y="212" font-size="30" font-weight="700">4</text><text x="309.3" y="248" font-size="30" font-weight="700">5</text><text x="309.3" y="284" font-size="30" font-weight="700">6</text><text x="309.3" y="320" font-size="30" font-weight="700">7</text><text x="309.3" y="356" font-size="30" font-weight="700">8</text><text x="309.3" y="392" font-size="30" font-weight="700">9</text><text x="309.3" y="428" font-size="30" font-weight="700">0</text><text x="309.3" y="464" font-size="30" font-weight="700">1</text><text x="309.3" y="500" font-size="30" font-weight="700">2</text><text x="309.3" y="536" font-size="30" font-weight="700">3</text><text x="309.3" y="572" font-size="30" font-weight="700">4</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -504" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.44999999999999996s" dur="1.22s" fill="freeze"/>
+    </g></g>
+    <text x="300" y="96" font-size="14" font-weight="600">December 2026</text>
+    <text x="300" y="118" font-size="12" class="muted">so far this month</text>
+  </g>
+  <g class="rise" style="animation-delay:0.24s" text-anchor="middle">
+    <defs><clipPath id="n2c0"><rect x="490.7" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n2c0)"><g>
+      <text x="500" y="68" font-size="30" font-weight="700" class="accent">0</text><text x="500" y="104" font-size="30" font-weight="700" class="accent">1</text><text x="500" y="140" font-size="30" font-weight="700" class="accent">2</text><text x="500" y="176" font-size="30" font-weight="700" class="accent">3</text><text x="500" y="212" font-size="30" font-weight="700" class="accent">4</text><text x="500" y="248" font-size="30" font-weight="700" class="accent">5</text><text x="500" y="284" font-size="30" font-weight="700" class="accent">6</text><text x="500" y="320" font-size="30" font-weight="700" class="accent">7</text><text x="500" y="356" font-size="30" font-weight="700" class="accent">8</text><text x="500" y="392" font-size="30" font-weight="700" class="accent">9</text><text x="500" y="428" font-size="30" font-weight="700" class="accent">0</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -360" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.6s" dur="1.1s" fill="freeze"/>
+    </g></g>
+    <text x="500" y="96" font-size="14" font-weight="600">Current streak</text>
+    <text x="500" y="118" font-size="12" class="muted">starts today</text>
+  </g>
+  <g class="rise" style="animation-delay:0.36s" text-anchor="middle">
+    <defs><clipPath id="n3c0"><rect x="690.7" y="38" width="18.6" height="37.5"/></clipPath></defs>
+    <g clip-path="url(#n3c0)"><g>
+      <text x="700" y="68" font-size="30" font-weight="700">0</text><text x="700" y="104" font-size="30" font-weight="700">1</text><text x="700" y="140" font-size="30" font-weight="700">2</text><text x="700" y="176" font-size="30" font-weight="700">3</text><text x="700" y="212" font-size="30" font-weight="700">4</text><text x="700" y="248" font-size="30" font-weight="700">5</text><text x="700" y="284" font-size="30" font-weight="700">6</text><text x="700" y="320" font-size="30" font-weight="700">7</text><text x="700" y="356" font-size="30" font-weight="700">8</text><text x="700" y="392" font-size="30" font-weight="700">9</text><text x="700" y="428" font-size="30" font-weight="700">0</text><text x="700" y="464" font-size="30" font-weight="700">1</text><text x="700" y="500" font-size="30" font-weight="700">2</text><text x="700" y="536" font-size="30" font-weight="700">3</text><text x="700" y="572" font-size="30" font-weight="700">4</text><text x="700" y="608" font-size="30" font-weight="700">5</text><text x="700" y="644" font-size="30" font-weight="700">6</text><text x="700" y="680" font-size="30" font-weight="700">7</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -612" keyTimes="0;1" calcMode="spline" keySplines=".15 .75 .25 1" begin="0.75s" dur="1.1s" fill="freeze"/>
+    </g></g>
+    <text x="700" y="96" font-size="14" font-weight="600">Longest streak</text>
+    <text x="700" y="118" font-size="12" class="muted">8 Nov – 14 Nov 2026</text>
+  </g>
+</svg>
