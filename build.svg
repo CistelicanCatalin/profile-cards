@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="252" viewBox="0 0 800 252" role="img" aria-label="Multi-tenant SaaS, Marketplaces &amp; shops, Internal business tools, Learning platforms, Integrations, Audits &amp; maintenance">
+  <style>
+    :root { --bg:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#59636e; --accent:#1a7f37; --accent2:#2da44e; --soft:#dafbe1; --grid:#eaeef2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0d1117; --border:#30363d; --text:#e6edf3; --muted:#9198a1; --accent:#3fb950; --accent2:#2ea043; --soft:#0f2e1a; --grid:#21262d; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: var(--text); }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--accent); }
+    .rise { opacity: 0; transform: translateY(8px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise, .c { opacity: 1 !important; transform: none !important; } }
+    
+  </style>
+<g class="rise" style="animation-delay:0s"><g transform="translate(16 16)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g><rect x="0" y="0" width="30" height="7" rx="2" fill="var(--accent)" opacity="1"><animate attributeName="x" values="0;3;0" dur="2s" repeatCount="indefinite"/></rect><rect x="0" y="9" width="30" height="7" rx="2" fill="var(--accent)" opacity="0.75"><animate attributeName="x" values="0;-3;0" dur="2.4s" repeatCount="indefinite"/></rect><rect x="0" y="18" width="30" height="7" rx="2" fill="var(--accent)" opacity="0.5"><animate attributeName="x" values="0;3;0" dur="2.8s" repeatCount="indefinite"/></rect></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Multi-tenant SaaS</text>
+      <text x="18" y="72" font-size="12" class="muted">One codebase, many organisations,</text>
+      <text x="18" y="89" font-size="12" class="muted">strict tenant isolation</text>
+    </g></g>
+  <g class="rise" style="animation-delay:0.12s"><g transform="translate(276 16)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g><path d="M3 10 L27 10 L24 28 L6 28 Z" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 10 Q10 2 15 2 Q20 2 20 10" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+      <circle cx="9" cy="19" r="2" fill="var(--accent)"><animate attributeName="cy" values="19;15;19" dur="1.2s" begin="0s" repeatCount="indefinite"/></circle><circle cx="15" cy="19" r="2" fill="var(--accent)"><animate attributeName="cy" values="19;15;19" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="21" cy="19" r="2" fill="var(--accent)"><animate attributeName="cy" values="19;15;19" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Marketplaces &amp; shops</text>
+      <text x="18" y="72" font-size="12" class="muted">Vendors, split orders, payouts,</text>
+      <text x="18" y="89" font-size="12" class="muted">stock reservation</text>
+    </g></g>
+  <g class="rise" style="animation-delay:0.24s"><g transform="translate(536 16)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g transform="translate(15 15)"><g><path d="M9 0 L14 0 M6.36 6.36 L9.9 9.9 M0 9 L0 14 M-6.36 6.36 L-9.9 9.9 M-9 0 L-14 0 M-6.36 -6.36 L-9.9 -9.9 M0 -9 L0 -14 M6.36 -6.36 L9.9 -9.9" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+      <circle r="9" fill="none" stroke="var(--accent)" stroke-width="3"/><circle r="3.5" fill="var(--accent)"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6s" repeatCount="indefinite"/></g></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Internal business tools</text>
+      <text x="18" y="72" font-size="12" class="muted">Stock, approvals, barcode</text>
+      <text x="18" y="89" font-size="12" class="muted">scanning, audit trails</text>
+    </g></g>
+  <g class="rise" style="animation-delay:0.36s"><g transform="translate(16 132)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g><rect x="0" y="4" width="30" height="20" rx="3" fill="none" stroke="var(--accent)" stroke-width="2.5"/><path d="M12 9 L20 14 L12 19 Z" fill="var(--accent)"/>
+      <rect x="0" y="27" width="30" height="3" rx="1.5" fill="var(--grid)"/><rect x="0" y="27" width="0" height="3" rx="1.5" fill="var(--accent)"><animate attributeName="width" values="0;30;30" keyTimes="0;.8;1" dur="2.6s" repeatCount="indefinite"/></rect></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Learning platforms</text>
+      <text x="18" y="72" font-size="12" class="muted">Courses, quizzes, progress</text>
+      <text x="18" y="89" font-size="12" class="muted">tracking, certificates</text>
+    </g></g>
+  <g class="rise" style="animation-delay:0.48s"><g transform="translate(276 132)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g><circle cx="4" cy="15" r="4" fill="var(--accent)"/><circle cx="28" cy="15" r="4" fill="var(--accent)"/><line x1="8" y1="15" x2="24" y2="15" stroke="var(--grid)" stroke-width="2.5"/>
+      <circle cy="15" r="2.6" fill="var(--accent)"><animate attributeName="cx" values="8;24;8" dur="1.8s" repeatCount="indefinite"/></circle></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Integrations</text>
+      <text x="18" y="72" font-size="12" class="muted">Payments, accounting, CRM,</text>
+      <text x="18" y="89" font-size="12" class="muted">webhooks that retry</text>
+    </g></g>
+  <g class="rise" style="animation-delay:0.6s"><g transform="translate(536 132)">
+      <rect x="0.5" y="0.5" width="247" height="103" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+      <rect x="12" y="0.5" width="224" height="2" rx="1" fill="var(--accent)" opacity=".5"/>
+      <g transform="translate(18 20)"><g><path d="M15 1 L28 6 V15 Q28 25 15 30 Q2 25 2 15 V6 Z" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M9 15 L13.5 19.5 L21 11" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="20" stroke-dashoffset="20">
+      <animate attributeName="stroke-dashoffset" values="20;0;0;20" keyTimes="0;.35;.85;1" dur="3s" repeatCount="indefinite"/></path></g></g>
+      <text x="62" y="36" font-size="14" font-weight="700">Audits &amp; maintenance</text>
+      <text x="18" y="72" font-size="12" class="muted">Performance, security,</text>
+      <text x="18" y="89" font-size="12" class="muted">deploys and backups</text>
+    </g></g>
+</svg>

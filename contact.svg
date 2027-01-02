@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176" role="img" aria-label="Have a project in mind?. You work directly with the person who writes the code.. hello@horizen.ro  ·  horizen.ro  ·  LinkedIn">
+  <style>
+    :root { --bg:#ffffff; --border:#d0d7de; --text:#1f2328; --muted:#59636e; --accent:#1a7f37; --accent2:#2da44e; --soft:#dafbe1; --grid:#eaeef2; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0d1117; --border:#30363d; --text:#e6edf3; --muted:#9198a1; --accent:#3fb950; --accent2:#2ea043; --soft:#0f2e1a; --grid:#21262d; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: var(--text); }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--accent); }
+    .rise { opacity: 0; transform: translateY(8px); animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise, .c { opacity: 1 !important; transform: none !important; } }
+    
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2.2s ease-out infinite; }
+    @keyframes ring { 0% { opacity: .55; transform: scale(1); } 100% { opacity: 0; transform: scale(1.18, 1.6); } }
+    .nudge { animation: nudge 1.6s ease-in-out infinite; }
+    @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+  </style>
+
+  <defs><radialGradient id="blob"><stop offset="0" stop-color="var(--accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></radialGradient></defs>
+  <rect x="0.5" y="0.5" width="799" height="175" rx="10" fill="var(--bg)" stroke="var(--border)"/>
+  <defs><linearGradient id="sheen" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <stop offset=".5" stop-color="var(--accent)" stop-opacity="1"/>
+    <stop offset="1" stop-color="var(--accent2)" stop-opacity=".15"/>
+    <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+  </linearGradient></defs>
+  <rect x="10" y="0.5" width="780" height="3" rx="1.5" fill="url(#sheen)"/>
+  <circle cx="660" cy="90" r="150" fill="url(#blob)">
+    <animate attributeName="cx" values="640;700;640" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;110;70" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <g class="rise">
+    <text x="40" y="64" font-size="26" font-weight="700">Have a project in mind?</text>
+    <text x="40" y="94" font-size="15" class="muted">You work directly with the person who writes the code.</text>
+  </g>
+  <g class="rise" style="animation-delay:.25s"><text x="40" y="136" font-size="14" class="muted">hello@horizen.ro  ·  horizen.ro  ·  LinkedIn</text></g>
+  <g class="rise" style="animation-delay:.4s"><g transform="translate(555 68)">
+    <rect class="ring" x="0" y="0" width="205" height="44" rx="22" fill="none" stroke="var(--accent)" stroke-width="2"/>
+    <rect x="0" y="0" width="205" height="44" rx="22" fill="var(--accent)"/>
+    <text x="85.5" y="28" font-size="15" font-weight="700" text-anchor="middle" style="fill:var(--bg)">Start a project</text>
+    <g class="nudge"><text x="171" y="28" font-size="17" font-weight="700" style="fill:var(--bg)">→</text></g>
+  </g></g>
+</svg>
